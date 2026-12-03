@@ -96,35 +96,35 @@ eamodio.gitlens: "{\"gitlens:settings:migrated\":[\"graph.details.location:auto\
   dAt\":1786693218608,\"lastUsedAt\":1795332089163},\"action:gitlens.graph.walk\
   through.started:happened\":{\"count\":2,\"firstUsedAt\":1786693223767,\"lastU\
   sedAt\":1786693223802},\"command:gitlens.showWelcomeView:executed\":{\"count\
-  \":5,\"firstUsedAt\":1786693223768,\"lastUsedAt\":1789960445067},\"command:gi\
-  tlens.views.welcome.close:executed\":{\"count\":5,\"firstUsedAt\":17866932264\
-  97,\"lastUsedAt\":1789960456020},\"command:gitlens.onboarding.dismiss:executed\
+  \":6,\"firstUsedAt\":1786693223768,\"lastUsedAt\":1796301098483},\"command:gi\
+  tlens.views.welcome.close:executed\":{\"count\":6,\"firstUsedAt\":17866932264\
+  97,\"lastUsedAt\":1796301104557},\"command:gitlens.onboarding.dismiss:executed\
   \":{\"count\":1,\"firstUsedAt\":1786693229058,\"lastUsedAt\":1786693229058},\
   \"homeView:shown\":{\"count\":2,\"firstUsedAt\":1786693233549,\"lastUsedAt\":\
   1786693274925},\"action:gitlens.graph.details.wipShown:happened\":{\"count\":\
   143,\"firstUsedAt\":1786693325050,\"lastUsedAt\":1795424456722},\"graphView:s\
-  hown\":{\"count\":298,\"firstUsedAt\":1786694472929,\"lastUsedAt\":1795867073\
-  991},\"command:gitlens.views.launchpad.attach:executed\":{\"count\":1,\"first\
+  hown\":{\"count\":314,\"firstUsedAt\":1786694472929,\"lastUsedAt\":1796301468\
+  783},\"command:gitlens.views.launchpad.attach:executed\":{\"count\":1,\"first\
   UsedAt\":1786946726998,\"lastUsedAt\":1786946726998},\"command:gitlens.fetch:\
   graph:executed\":{\"count\":3,\"firstUsedAt\":1787159398817,\"lastUsedAt\":17\
-  89481328935},\"command:gitlens.gitCommands:executed\":{\"count\":112,\"firstU\
-  sedAt\":1787159398818,\"lastUsedAt\":1795275986764},\"command:gitlens.showLau\
+  89481328935},\"command:gitlens.gitCommands:executed\":{\"count\":113,\"firstU\
+  sedAt\":1787159398818,\"lastUsedAt\":1796209402799},\"command:gitlens.showLau\
   nchpad:executed\":{\"count\":2,\"firstUsedAt\":1787215806590,\"lastUsedAt\":1\
   787224781550},\"command:gitlens.welcome.showComposer:executed\":{\"count\":1,\
   \"firstUsedAt\":1787215838852,\"lastUsedAt\":1787215838852},\"command:gitlens\
   .showGraph:executed\":{\"count\":2,\"firstUsedAt\":1787215838853,\"lastUsedAt\
   \":1790263638691},\"action:gitlens.graph.details.composeMode:happened\":{\"co\
   unt\":2,\"firstUsedAt\":1787215838896,\"lastUsedAt\":1788329407040},\"action:\
-  gitlens.graph.overview.shown:happened\":{\"count\":27,\"firstUsedAt\":1787226\
-  707213,\"lastUsedAt\":1795852782885},\"command:gitlens.graph.push:executed\":{\
+  gitlens.graph.overview.shown:happened\":{\"count\":30,\"firstUsedAt\":1787226\
+  707213,\"lastUsedAt\":1796209284530},\"command:gitlens.graph.push:executed\":{\
   \"count\":87,\"firstUsedAt\":1787252100884,\"lastUsedAt\":1790499162758},\"ac\
   tion:gitlens.graph.details.reviewMode:happened\":{\"count\":3,\"firstUsedAt\"\
   :1787311857115,\"lastUsedAt\":1788329323200},\"command:gitlens.diffWith:execu\
   ted\":{\"count\":11,\"firstUsedAt\":1787311869762,\"lastUsedAt\":179506559840\
   7},\"command:gitlens.copyRemoteFileUrlWithoutRange:executed\":{\"count\":1,\"\
   firstUsedAt\":1787314746978,\"lastUsedAt\":1787314746978},\"command:gitlens.o\
-  penOnRemote:executed\":{\"count\":3,\"firstUsedAt\":1787314747100,\"lastUsedAt\
-  \":1795065605965},\"command:gitlens.openInIntegratedTerminal:graph:executed\"\
+  penOnRemote:executed\":{\"count\":5,\"firstUsedAt\":1787314747100,\"lastUsedAt\
+  \":1796209314805},\"command:gitlens.openInIntegratedTerminal:graph:executed\"\
   :{\"count\":1,\"firstUsedAt\":1787402493577,\"lastUsedAt\":1787402493577},\"c\
   ommand:gitlens.views.graph.refresh:executed\":{\"count\":6,\"firstUsedAt\":17\
   87407455273,\"lastUsedAt\":1788323397999},\"command:gitlens.plus.signUp:execu\
@@ -133,8 +133,8 @@ eamodio.gitlens: "{\"gitlens:settings:migrated\":[\"graph.details.location:auto\
   \":1787927942836,\"lastUsedAt\":1787927942836},\"command:gitlens.switchToAnot\
   herBranch:graph:executed\":{\"count\":11,\"firstUsedAt\":1787999233437,\"last\
   UsedAt\":1795275986763},\"action:gitlens.mcp.bundledMcpDefinitionProvided:hap\
-  pened\":{\"count\":689,\"firstUsedAt\":1788312643899,\"lastUsedAt\":179603824\
-  2083},\"command:gitlens.graph.copySha:executed\":{\"count\":1,\"firstUsedAt\"\
+  pened\":{\"count\":795,\"firstUsedAt\":1788312643899,\"lastUsedAt\":179630471\
+  1003},\"command:gitlens.graph.copySha:executed\":{\"count\":1,\"firstUsedAt\"\
   :1788322763204,\"lastUsedAt\":1788322763204},\"command:gitlens.copyShaToClipb\
   oard:executed\":{\"count\":1,\"firstUsedAt\":1788322763204,\"lastUsedAt\":178\
   8322763204},\"command:gitlens.graph.switchToCommit:executed\":{\"count\":1,\"\
@@ -152,8 +152,8 @@ eamodio.gitlens: "{\"gitlens:settings:migrated\":[\"graph.details.location:auto\
   \":{\"count\":1,\"firstUsedAt\":1788413959361,\"lastUsedAt\":1788413959361},\
   \"command:gitlens.publishBranch:graph:executed\":{\"count\":1,\"firstUsedAt\"\
   :1788516039094,\"lastUsedAt\":1788516039094},\"action:gitlens.graph.scope.cha\
-  nged:happened\":{\"count\":2,\"firstUsedAt\":1788539488298,\"lastUsedAt\":179\
-  5276083514},\"command:gitlens.views.scm.grouped.welcome.dismiss:executed\":{\
+  nged:happened\":{\"count\":3,\"firstUsedAt\":1788539488298,\"lastUsedAt\":179\
+  6300975645},\"command:gitlens.views.scm.grouped.welcome.dismiss:executed\":{\
   \"count\":1,\"firstUsedAt\":1788594293046,\"lastUsedAt\":1788594293046},\"com\
   mand:gitlens.views.scm.grouped.commits:executed\":{\"count\":1,\"firstUsedAt\
   \":1788594296512,\"lastUsedAt\":1788594296512},\"command:gitlens.views.scm.gr\
@@ -183,22 +183,27 @@ eamodio.gitlens: "{\"gitlens:settings:migrated\":[\"graph.details.location:auto\
   uted\":{\"count\":2,\"firstUsedAt\":1789960127449,\"lastUsedAt\":179533194740\
   5},\"command:gitlens.plus.reactivateProTrial:executed\":{\"count\":1,\"firstU\
   sedAt\":1789960159550,\"lastUsedAt\":1789960159550},\"commitsView:shown\":{\"\
-  count\":1,\"firstUsedAt\":1790268453899,\"lastUsedAt\":1790268453899},\"comma\
+  count\":4,\"firstUsedAt\":1790268453899,\"lastUsedAt\":1796178833003},\"comma\
   nd:gitlens.graph.openBranchOnRemote:executed\":{\"count\":1,\"firstUsedAt\":1\
   795065605964,\"lastUsedAt\":1795065605964},\"command:gitlens.copyRelativePath\
   ToClipboard:executed\":{\"count\":1,\"firstUsedAt\":1795144645853,\"lastUsedAt\
   \":1795144645853},\"command:gitlens.plus.cloudIntegrations.connect:executed\"\
   :{\"count\":3,\"firstUsedAt\":1795331941965,\"lastUsedAt\":1795332089162},\"c\
   ommand:gitlens.plus.upgrade:executed\":{\"count\":1,\"firstUsedAt\":179585327\
-  3306,\"lastUsedAt\":1795853273306}},\"gitlens:gk:8bcb4e9a-0530-4282-8a55-cb4b\
-  d62a51e8:checkin\":{\"v\":1,\"timestamp\":1788312519046,\"data\":{\"user\":{\
-  \"id\":\"8bcb4e9a-0530-4282-8a55-cb4bd62a51e8\",\"name\":\"yjdyamv\",\"email\
-  \":\"yjdyamv@tutamail.com\",\"status\":\"activated\",\"firstGitLensCheckIn\":\
-  null,\"createdDate\":\"2025-09-22T13:29:38.000Z\"},\"licenses\":{\"paidLicens\
-  es\":{},\"effectiveLicenses\":{}},\"nextOptInDate\":\"2026-02-24T00:00:00.000Z\
-  \"}},\"gitlens:gk:8bcb4e9a-0530-4282-8a55-cb4bd62a51e8:organizations\":{\"v\"\
-  :1,\"timestamp\":1790871356950,\"data\":[{\"id\":\"68d14f42dd5500629a666fe2\",\
-  \"name\":\"yjdyamv's
+  3306,\"lastUsedAt\":1795853273306},\"command:gitlens.copyRemoteRepositoryUrl:\
+  graph:executed\":{\"count\":1,\"firstUsedAt\":1796209305461,\"lastUsedAt\":17\
+  96209305461},\"command:gitlens.copyRemoteBranchesUrl:graph:executed\":{\"count\
+  \":1,\"firstUsedAt\":1796209314804,\"lastUsedAt\":1796209314804},\"command:gi\
+  tlens.removeRemote:graph:executed\":{\"count\":1,\"firstUsedAt\":179620940279\
+  8,\"lastUsedAt\":1796209402798}},\"gitlens:gk:8bcb4e9a-0530-4282-8a55-cb4bd62\
+  a51e8:checkin\":{\"v\":1,\"timestamp\":1788312519046,\"data\":{\"user\":{\"id\
+  \":\"8bcb4e9a-0530-4282-8a55-cb4bd62a51e8\",\"name\":\"yjdyamv\",\"email\":\"\
+  yjdyamv@tutamail.com\",\"status\":\"activated\",\"firstGitLensCheckIn\":null,\
+  \"createdDate\":\"2025-09-22T13:29:38.000Z\"},\"licenses\":{\"paidLicenses\":\
+  {},\"effectiveLicenses\":{}},\"nextOptInDate\":\"2026-02-24T00:00:00.000Z\"}},\
+  \"gitlens:gk:8bcb4e9a-0530-4282-8a55-cb4bd62a51e8:organizations\":{\"v\":1,\"\
+  timestamp\":1790871356950,\"data\":[{\"id\":\"68d14f42dd5500629a666fe2\",\"na\
+  me\":\"yjdyamv's
   organization\",\"role\":\"owner\"}]},\"gitlens:plus:trialReset:8bcb4e9a-0530-\
   4282-8a55-cb4bd62a51e8:attempted\":true,\"gitlens:integrations:configured\":{\
   \"github\":[]},\"gitlens:avatars\":[[\"d7bf3cafd49d54d059ff95af63398b22:64\",{\
@@ -257,7 +262,11 @@ eamodio.gitlens: "{\"gitlens:settings:migrated\":[\"graph.details.location:auto\
   voyager-enterprise:attempted\":true,\"gitlens:plus:preview:graph:usages\":[{\
   \"startedOn\":\"2026-11-19T05:19:35.072Z\",\"expiresOn\":\"2026-11-22T05:19:3\
   5.072Z\"}],\"gitlens:integrations:migrated:jiraDiscovery\":true}"
-golang.go: '{"go.extensionVersion":"0.40.0","telemetryStartTime":"2026-04-24T15:43:25.584Z","latestGoVersions":{"timestamp":1795843122454,"goVersions":[]},"goplsSurveyConfig":"{\"prompt\":true,\"promptThisMonth\":false,\"dateComputedPromptThisMonth\":\"2026-07-03T14:19:10.205Z\"}","developerSurveyConfigState":"{\"config\":{\"StartDate\":\"2025-09-09T00:00:00.000Z\",\"EndDate\":\"2025-10-01T00:00:00.000Z\",\"URL\":\"https://google.qualtrics.com/jfe/form/SV_3wwSstC8vv4Ymkm?s=v\"},\"version\":\"v0.1.0\",\"lastDateUpdated\":\"2026-07-03T14:19:10.206Z\"}"}'
+golang.go: '{"go.extensionVersion":"0.40.0","telemetryStartTime":"2026-04-24T15:43:25.584Z","latestGoVersions":{"timestamp":1796180193013,"goVersions":[{"binpath":"golang.org/dl/go1.27.4","label":"Go
+  1.27.4","available":false,"description":"download
+  golang.org/dl/go1.27.4"},{"binpath":"golang.org/dl/go1.26.11","label":"Go
+  1.26.11","available":false,"description":"download
+  golang.org/dl/go1.26.11"}]},"goplsSurveyConfig":"{\"prompt\":true,\"promptThisMonth\":false,\"dateComputedPromptThisMonth\":\"2026-07-03T14:19:10.205Z\"}","developerSurveyConfigState":"{\"config\":{\"StartDate\":\"2025-09-09T00:00:00.000Z\",\"EndDate\":\"2025-10-01T00:00:00.000Z\",\"URL\":\"https://google.qualtrics.com/jfe/form/SV_3wwSstC8vv4Ymkm?s=v\"},\"version\":\"v0.1.0\",\"lastDateUpdated\":\"2026-07-03T14:19:10.206Z\"}"}'
 hediet.vscode-drawio: '{"hediet.vscode-drawio.local-storage":{".drawio-config":"{\"language\":\"\",\"customFonts\":[],\"libraries\":\"general;flowchart\",\"customLibraries\":[\"L.scratchpad\"],\"plugins\":[],\"recentColors\":[\"none\",\"FFFF99\"],\"formatWidth\":0,\"createTarget\":false,\"pageFormat\":{\"x\":0,\"y\":0,\"width\":827,\"height\":1169},\"search\":true,\"showStartScreen\":true,\"gridColor\":\"light-dark(#d0d0d0,
   #424242)\",\"darkGridColor\":\"#424242\",\"autosave\":true,\"openCounter\":0,\"version\":18,\"unit\":1,\"isRulerOn\":false,\"ui\":\"\",\"sketchMode\":false}"}}'
 hverlin.mise-vscode: '{"mise.ignoreNewVersion":"2026.4.19"}'
@@ -265,196 +274,200 @@ JetBrains.resharper-code: '{"preflight/licenseArgeement/26c5016d78a63d26":true,"
 ms-azuretools.vscode-containers: '{"containers.settings.migrated":true}'
 ms-python.debugpy: '{"PYTHON_GLOBAL_STORAGE_KEYS":[{"key":"PYTHON_EXTENSION_GLOBAL_STORAGE_KEYS","defaultValue":[]}]}'
 ms-python.python: "{\"isRemoteGlobalSettingCopiedKey\":true,\"pylanceDefaultPro\
-  mptMemento\":true,\"PYTHON_GLOBAL_STORAGE_KEYS\":[{\"key\":\"WORKSPACE_FOLDER\
-  _INTERPRETER_PATH_C:\\\\USERS\\\\ADMIN\\\\DESKTOP\\\\CMAKE-TEST\"},{\"key\":\
-  \"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\ADMIN\\\\DESKTOP\\\\DEBUG-TEST\
-  \\\\DEBUG-TEST\",\"defaultValue\":false},{\"key\":\"WORKSPACE_FOLDER_INTERPRE\
-  TER_PATH_C:\\\\USERS\\\\ADMIN\\\\DESKTOP\\\\DEBUG-TEST\\\\DEBUG-TEST\"},{\"key\
-  \":\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\ADMIN\\\\DESKTOP\\\\GDAL-N\
-  ODE\",\"defaultValue\":false},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_C:\
-  \\\\USERS\\\\ADMIN\\\\DESKTOP\\\\GDAL-NODE\"},{\"key\":\"PYTHON_WAS_DISCOVERY\
-  _TRIGGERED_C:\\\\USERS\\\\ADMIN\\\\DESKTOP\\\\SOME-OFFICE\",\"defaultValue\":\
-  false},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_C:\\\\USERS\\\\ADMIN\\\\D\
-  ESKTOP\\\\SOME-OFFICE\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\
-  \\\\ADMIN\\\\DESKTOP\\\\7-ZIP-ZSTD\",\"defaultValue\":false},{\"key\":\"WORKS\
-  PACE_FOLDER_INTERPRETER_PATH_C:\\\\USERS\\\\ADMIN\\\\DESKTOP\\\\7-ZIP-ZSTD\"}\
-  ,{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\ADMIN\\\\DOWNLOADS\
+  mptMemento\":true,\"PYTHON_GLOBAL_STORAGE_KEYS\":[{\"key\":\"PYTHON_WAS_DISCO\
+  VERY_TRIGGERED_C:\\\\USERS\\\\ADMIN\\\\DOWNLOADS\\\\COURSE-REPORT-MAIN\\\\GNS\
+  S原理与应用\\\\作业1\",\"defaultValue\":false},{\"key\":\"WORKSPACE_FOLDER_INTERPRET\
+  ER_PATH_C:\\\\USERS\\\\ADMIN\\\\DOWNLOADS\\\\COURSE-REPORT-MAIN\\\\GNSS原理与应用\\\
+  \\作业1\"},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_C:\\\\USERS\\\\ADMIN\\\
+  \\DESKTOP\\\\CMAKE-TEST\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\US\
+  ERS\\\\ADMIN\\\\DESKTOP\\\\DEBUG-TEST\\\\DEBUG-TEST\",\"defaultValue\":false}\
+  ,{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_C:\\\\USERS\\\\ADMIN\\\\DESKTOP\
+  \\\\DEBUG-TEST\\\\DEBUG-TEST\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\
+  \\USERS\\\\ADMIN\\\\DESKTOP\\\\GDAL-NODE\",\"defaultValue\":false},{\"key\":\
+  \"WORKSPACE_FOLDER_INTERPRETER_PATH_C:\\\\USERS\\\\ADMIN\\\\DESKTOP\\\\GDAL-N\
+  ODE\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\ADMIN\\\\DESK\
+  TOP\\\\SOME-OFFICE\",\"defaultValue\":false},{\"key\":\"WORKSPACE_FOLDER_INTE\
+  RPRETER_PATH_C:\\\\USERS\\\\ADMIN\\\\DESKTOP\\\\SOME-OFFICE\"},{\"key\":\"PYT\
+  HON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\ADMIN\\\\DESKTOP\\\\7-ZIP-ZSTD\",\
+  \"defaultValue\":false},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_C:\\\\US\
+  ERS\\\\ADMIN\\\\DESKTOP\\\\7-ZIP-ZSTD\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIG\
+  GERED_C:\\\\USERS\\\\ADMIN\\\\DOWNLOADS\",\"defaultValue\":false},{\"key\":\"\
+  WORKSPACE_FOLDER_INTERPRETER_PATH_C:\\\\USERS\\\\ADMIN\\\\DOWNLOADS\"},{\"key\
+  \":\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\ADMIN\\\\DESKTOP\\\\7-ZIP-\
+  ZSTD-NATIVE\",\"defaultValue\":false},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER\
+  _PATH_C:\\\\USERS\\\\ADMIN\\\\DESKTOP\\\\7-ZIP-ZSTD-NATIVE\"},{\"key\":\"PYTH\
+  ON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\ADMIN\\\\IDEAPROJECTS\\\\UNTITLED1\
   \",\"defaultValue\":false},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_C:\\\
-  \\USERS\\\\ADMIN\\\\DOWNLOADS\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\
-  \\\\USERS\\\\ADMIN\\\\DESKTOP\\\\7-ZIP-ZSTD-NATIVE\",\"defaultValue\":false},{\
-  \"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_C:\\\\USERS\\\\ADMIN\\\\DESKTOP\\\
-  \\7-ZIP-ZSTD-NATIVE\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\
-  \\ADMIN\\\\IDEAPROJECTS\\\\UNTITLED1\",\"defaultValue\":false},{\"key\":\"WOR\
-  KSPACE_FOLDER_INTERPRETER_PATH_C:\\\\USERS\\\\ADMIN\\\\IDEAPROJECTS\\\\UNTITL\
-  ED1\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\ADMIN\\\\DESK\
-  TOP\\\\VSCODE-SMART-ARCHIVE\",\"defaultValue\":false},{\"key\":\"WORKSPACE_FO\
-  LDER_INTERPRETER_PATH_C:\\\\USERS\\\\ADMIN\\\\DESKTOP\\\\VSCODE-SMART-ARCHIVE\
-  \"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\ADMIN\\\\DESKTOP\
-  \\\\RAR-RS\",\"defaultValue\":false},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_\
-  PATH_C:\\\\USERS\\\\ADMIN\\\\DESKTOP\\\\RAR-RS\"},{\"key\":\"PYTHON_WAS_DISCO\
-  VERY_TRIGGERED_C:\\\\USERS\\\\ADMIN\\\\DESKTOP\\\\CONTACTPUTIANHOSPITAL\",\"d\
-  efaultValue\":false},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_C:\\\\USERS\
-  \\\\ADMIN\\\\DESKTOP\\\\CONTACTPUTIANHOSPITAL\"},{\"key\":\"PYTHON_WAS_DISCOV\
-  ERY_TRIGGERED_C:\\\\USERS\\\\ADMIN\\\\DESKTOP\\\\RS_DEBUG_TEST\",\"defaultVal\
-  ue\":false},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_C:\\\\USERS\\\\ADMIN\
-  \\\\DESKTOP\\\\RS_DEBUG_TEST\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\
-  \\USERS\\\\ADMIN\\\\DESKTOP\\\\WPS-LAYOUT\",\"defaultValue\":false},{\"key\":\
-  \"WORKSPACE_FOLDER_INTERPRETER_PATH_C:\\\\USERS\\\\ADMIN\\\\DESKTOP\\\\WPS-LA\
-  YOUT\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\ADMIN\\\\DES\
-  KTOP\\\\GHLAB\",\"defaultValue\":false},{\"key\":\"WORKSPACE_FOLDER_INTERPRET\
-  ER_PATH_C:\\\\USERS\\\\ADMIN\\\\DESKTOP\\\\GHLAB\"},{\"key\":\"PYTHON_WAS_DIS\
-  COVERY_TRIGGERED_C:\\\\USERS\\\\ADMIN\\\\DESKTOP\\\\JAVA-TEST\",\"defaultValue\
-  \":false},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_C:\\\\USERS\\\\ADMIN\\\
-  \\DESKTOP\\\\JAVA-TEST\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USE\
-  RS\\\\ADMIN\\\\DESKTOP\\\\PATCH_ALL\",\"defaultValue\":false},{\"key\":\"WORK\
-  SPACE_FOLDER_INTERPRETER_PATH_C:\\\\USERS\\\\ADMIN\\\\DESKTOP\\\\PATCH_ALL\"}\
-  ,{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\\
-  ACTIVATION_FILES\",\"defaultValue\":false},{\"key\":\"WORKSPACE_FOLDER_INTERP\
-  RETER_PATH_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\ACTIVATION_FILES\"},{\"key\":\"P\
-  YTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\GDAL-RS-NAPI\
+  \\USERS\\\\ADMIN\\\\IDEAPROJECTS\\\\UNTITLED1\"},{\"key\":\"PYTHON_WAS_DISCOV\
+  ERY_TRIGGERED_C:\\\\USERS\\\\ADMIN\\\\DESKTOP\\\\VSCODE-SMART-ARCHIVE\",\"def\
+  aultValue\":false},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_C:\\\\USERS\\\
+  \\ADMIN\\\\DESKTOP\\\\VSCODE-SMART-ARCHIVE\"},{\"key\":\"PYTHON_WAS_DISCOVERY\
+  _TRIGGERED_C:\\\\USERS\\\\ADMIN\\\\DESKTOP\\\\RAR-RS\",\"defaultValue\":false\
+  },{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_C:\\\\USERS\\\\ADMIN\\\\DESKTOP\
+  \\\\RAR-RS\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\ADMIN\\\
+  \\DESKTOP\\\\CONTACTPUTIANHOSPITAL\",\"defaultValue\":false},{\"key\":\"WORKS\
+  PACE_FOLDER_INTERPRETER_PATH_C:\\\\USERS\\\\ADMIN\\\\DESKTOP\\\\CONTACTPUTIAN\
+  HOSPITAL\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\ADMIN\\\
+  \\DESKTOP\\\\RS_DEBUG_TEST\",\"defaultValue\":false},{\"key\":\"WORKSPACE_FOL\
+  DER_INTERPRETER_PATH_C:\\\\USERS\\\\ADMIN\\\\DESKTOP\\\\RS_DEBUG_TEST\"},{\"k\
+  ey\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\ADMIN\\\\DESKTOP\\\\WPS-\
+  LAYOUT\",\"defaultValue\":false},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH\
+  _C:\\\\USERS\\\\ADMIN\\\\DESKTOP\\\\WPS-LAYOUT\"},{\"key\":\"PYTHON_WAS_DISCO\
+  VERY_TRIGGERED_C:\\\\USERS\\\\ADMIN\\\\DESKTOP\\\\GHLAB\",\"defaultValue\":fa\
+  lse},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_C:\\\\USERS\\\\ADMIN\\\\DES\
+  KTOP\\\\GHLAB\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\ADM\
+  IN\\\\DESKTOP\\\\JAVA-TEST\",\"defaultValue\":false},{\"key\":\"WORKSPACE_FOL\
+  DER_INTERPRETER_PATH_C:\\\\USERS\\\\ADMIN\\\\DESKTOP\\\\JAVA-TEST\"},{\"key\":\
+  \"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\ADMIN\\\\DESKTOP\\\\PATCH_ALL\
   \",\"defaultValue\":false},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_C:\\\
-  \\USERS\\\\YUAN\\\\DESKTOP\\\\GDAL-RS-NAPI\"},{\"key\":\"PYTHON_WAS_DISCOVERY\
-  _TRIGGERED_C:\\\\USERS\\\\YUAN\\\\NODE-GDAL-ASYNC\",\"defaultValue\":false},{\
-  \"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_C:\\\\USERS\\\\YUAN\\\\NODE-GDAL-\
-  ASYNC\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DES\
-  KTOP\\\\NODE-GDAL-ASYNC\",\"defaultValue\":false},{\"key\":\"WORKSPACE_FOLDER\
-  _INTERPRETER_PATH_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\NODE-GDAL-ASYNC\"},{\"key\
-  \":\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\SEQUOIA\
-  -SQ\",\"defaultValue\":false},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_C:\
-  \\\\USERS\\\\YUAN\\\\DESKTOP\\\\SEQUOIA-SQ\"},{\"key\":\"PYTHON_WAS_DISCOVERY\
-  _TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\TEST\\\\TEST\",\"defaultValue\":\
-  false},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_C:\\\\USERS\\\\YUAN\\\\DE\
-  SKTOP\\\\TEST\\\\TEST\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\
-  \\\\YUAN\\\\DESKTOP\\\\MODERN-SZU-THESIS\",\"defaultValue\":false},{\"key\":\
-  \"WORKSPACE_FOLDER_INTERPRETER_PATH_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\MODERN-\
-  SZU-THESIS\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\
-  \\DESKTOP\\\\RAR-RS.WORKTREES\\\\PROJECT-ANALYSIS-AND-DIRECTION\",\"defaultVa\
-  lue\":false},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_C:\\\\USERS\\\\YUAN\
-  \\\\DESKTOP\\\\RAR-RS.WORKTREES\\\\PROJECT-ANALYSIS-AND-DIRECTION\"},{\"key\":\
-  \"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\7-ZIP-ZSTD\
-  -NATIVE\",\"defaultValue\":false},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PAT\
-  H_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\7-ZIP-ZSTD-NATIVE\"},{\"key\":\"PYTHON_WA\
-  S_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\CODE-OSS-BUILD\",\"de\
-  faultValue\":false},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_C:\\\\USERS\\\
-  \\YUAN\\\\DESKTOP\\\\CODE-OSS-BUILD\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGE\
-  RED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\TUBAGREEN\",\"defaultValue\":false},{\"\
-  key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\T\
-  UBAGREEN\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\\
-  DESKTOP\\\\TUBA-DOWNLOADER\",\"defaultValue\":false},{\"key\":\"WORKSPACE_FOL\
-  DER_INTERPRETER_PATH_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\TUBA-DOWNLOADER\"},{\"\
-  key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\APPDATA\\\\ROAM\
-  ING\\\\UV\",\"defaultValue\":false},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_P\
-  ATH_C:\\\\USERS\\\\YUAN\\\\APPDATA\\\\ROAMING\\\\UV\"},{\"key\":\"PYTHON_WAS_\
-  DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\UVTEST\",\"defaultValue\
+  \\USERS\\\\ADMIN\\\\DESKTOP\\\\PATCH_ALL\"},{\"key\":\"PYTHON_WAS_DISCOVERY_T\
+  RIGGERED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\ACTIVATION_FILES\",\"defaultValue\
   \":false},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_C:\\\\USERS\\\\YUAN\\\
-  \\DESKTOP\\\\UVTEST\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\
-  \\YUAN\\\\DESKTOP\\\\CONTACTPUTIANHOSPITAL\",\"defaultValue\":false},{\"key\":\
-  \"WORKSPACE_FOLDER_INTERPRETER_PATH_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\CONTACT\
-  PUTIANHOSPITAL\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YU\
-  AN\\\\DOWNLOADS\\\\VSCODE-1.134.0\",\"defaultValue\":false},{\"key\":\"WORKSP\
-  ACE_FOLDER_INTERPRETER_PATH_C:\\\\USERS\\\\YUAN\\\\DOWNLOADS\\\\VSCODE-1.134.0\
-  \"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\
-  \\RARS\",\"defaultValue\":false},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH\
-  _C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\RARS\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TR\
-  IGGERED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\深圳无人机飞行路线规划\",\"defaultValue\":fals\
+  \\DESKTOP\\\\ACTIVATION_FILES\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\
+  \\\\USERS\\\\YUAN\\\\DESKTOP\\\\GDAL-RS-NAPI\",\"defaultValue\":false},{\"key\
+  \":\"WORKSPACE_FOLDER_INTERPRETER_PATH_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\GDAL\
+  -RS-NAPI\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\\
+  NODE-GDAL-ASYNC\",\"defaultValue\":false},{\"key\":\"WORKSPACE_FOLDER_INTERPR\
+  ETER_PATH_C:\\\\USERS\\\\YUAN\\\\NODE-GDAL-ASYNC\"},{\"key\":\"PYTHON_WAS_DIS\
+  COVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\NODE-GDAL-ASYNC\",\"defaul\
+  tValue\":false},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_C:\\\\USERS\\\\Y\
+  UAN\\\\DESKTOP\\\\NODE-GDAL-ASYNC\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERE\
+  D_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\SEQUOIA-SQ\",\"defaultValue\":false},{\"k\
+  ey\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\SE\
+  QUOIA-SQ\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\\
+  DESKTOP\\\\TEST\\\\TEST\",\"defaultValue\":false},{\"key\":\"WORKSPACE_FOLDER\
+  _INTERPRETER_PATH_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\TEST\\\\TEST\"},{\"key\":\
+  \"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\MODERN-SZU\
+  -THESIS\",\"defaultValue\":false},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PAT\
+  H_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\MODERN-SZU-THESIS\"},{\"key\":\"PYTHON_WA\
+  S_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\RAR-RS.WORKTREES\\\\P\
+  ROJECT-ANALYSIS-AND-DIRECTION\",\"defaultValue\":false},{\"key\":\"WORKSPACE_\
+  FOLDER_INTERPRETER_PATH_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\RAR-RS.WORKTREES\\\
+  \\PROJECT-ANALYSIS-AND-DIRECTION\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED\
+  _C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\7-ZIP-ZSTD-NATIVE\",\"defaultValue\":false\
+  },{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_C:\\\\USERS\\\\YUAN\\\\DESKTOP\
+  \\\\7-ZIP-ZSTD-NATIVE\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\
+  \\\\YUAN\\\\DESKTOP\\\\CODE-OSS-BUILD\",\"defaultValue\":false},{\"key\":\"WO\
+  RKSPACE_FOLDER_INTERPRETER_PATH_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\CODE-OSS-BU\
+  ILD\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DESKT\
+  OP\\\\TUBAGREEN\",\"defaultValue\":false},{\"key\":\"WORKSPACE_FOLDER_INTERPR\
+  ETER_PATH_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\TUBAGREEN\"},{\"key\":\"PYTHON_WA\
+  S_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\TUBA-DOWNLOADER\",\"d\
+  efaultValue\":false},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_C:\\\\USERS\
+  \\\\YUAN\\\\DESKTOP\\\\TUBA-DOWNLOADER\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRI\
+  GGERED_C:\\\\USERS\\\\YUAN\\\\APPDATA\\\\ROAMING\\\\UV\",\"defaultValue\":fal\
+  se},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_C:\\\\USERS\\\\YUAN\\\\APPDA\
+  TA\\\\ROAMING\\\\UV\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\
+  \\YUAN\\\\DESKTOP\\\\UVTEST\",\"defaultValue\":false},{\"key\":\"WORKSPACE_FO\
+  LDER_INTERPRETER_PATH_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\UVTEST\"},{\"key\":\"\
+  PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\CONTACTPUTIA\
+  NHOSPITAL\",\"defaultValue\":false},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_P\
+  ATH_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\CONTACTPUTIANHOSPITAL\"},{\"key\":\"PYT\
+  HON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DOWNLOADS\\\\VSCODE-1.134.0\
+  \",\"defaultValue\":false},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_C:\\\
+  \\USERS\\\\YUAN\\\\DOWNLOADS\\\\VSCODE-1.134.0\"},{\"key\":\"PYTHON_WAS_DISCO\
+  VERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\RARS\",\"defaultValue\":fals\
   e},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_C:\\\\USERS\\\\YUAN\\\\DESKTOP\
-  \\\\深圳无人机飞行路线规划\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\Y\
-  UAN\\\\DESKTOP\\\\COURSE-REPORT\",\"defaultValue\":false},{\"key\":\"WORKSPAC\
-  E_FOLDER_INTERPRETER_PATH_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\COURSE-REPORT\"},{\
-  \"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\SM\
-  ART-ARCHIVE-RAR\",\"defaultValue\":false},{\"key\":\"WORKSPACE_FOLDER_INTERPR\
-  ETER_PATH_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\SMART-ARCHIVE-RAR\"},{\"key\":\"P\
-  YTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\RAR-RS\",\"de\
-  faultValue\":false},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_C:\\\\USERS\\\
-  \\YUAN\\\\DESKTOP\\\\RAR-RS\"},{\"key\":\"remoteWorkspaceFolderKeysForWhichTh\
-  eCopyIsDone_Key\",\"defaultValue\":[]},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGE\
-  RED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\VSCODE-SMART-ARCHIVE\",\"defaultValue\"\
-  :false},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_C:\\\\USERS\\\\YUAN\\\\D\
-  ESKTOP\\\\VSCODE-SMART-ARCHIVE\"},{\"key\":\"preferredGlobalPyInterpreter\"},{\
-  \"key\":\"isRemoteGlobalSettingCopiedKey\",\"defaultValue\":false},{\"key\":\
-  \"autoSelectionInterpretersQueriedOnce\"},{\"key\":\"PYTHON_EXTENSION_GLOBAL_\
-  STORAGE_KEYS\",\"defaultValue\":[]},{\"key\":\"SHELL_INTEGRATION_WORKING_KEY_\
-  powershellCore\"},{\"key\":\"PYTHON_ENV_INFO_CACHEv2\",\"defaultValue\":[]},{\
-  \"key\":\"VSCode.ABExp.FeatureData\",\"defaultValue\":{\"features\":[]}}],\"P\
-  YTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\VSCODE-SMART-\
-  ARCHIVE\":true,\"autoSelectionInterpretersQueriedOnce\":true,\"PYTHON_WAS_DIS\
-  COVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\RAR-RS\":true,\"PYTHON_WAS\
-  _DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\SMART-ARCHIVE-RAR\":tr\
-  ue,\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\COURSE-\
-  REPORT\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\
-  \\\\深圳无人机飞行路线规划\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\
-  \\DESKTOP\\\\RARS\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\
-  \\\\DOWNLOADS\\\\VSCODE-1.134.0\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\
-  \\USERS\\\\YUAN\\\\DESKTOP\\\\CONTACTPUTIANHOSPITAL\":true,\"PYTHON_WAS_DISCO\
-  VERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\UVTEST\":true,\"PYTHON_WAS_D\
-  ISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\APPDATA\\\\ROAMING\\\\UV\":true,\"P\
-  YTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\TUBA-DOWNLOAD\
-  ER\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\\
-  TUBAGREEN\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DESK\
-  TOP\\\\CODE-OSS-BUILD\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\\
-  YUAN\\\\DESKTOP\\\\7-ZIP-ZSTD-NATIVE\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_\
-  C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\RAR-RS.WORKTREES\\\\PROJECT-ANALYSIS-AND-DI\
-  RECTION\":true,\"VSCode.ABExp.FeatureData\":{\"features\":[\"config.chat.agen\
-  tHost.byokModels.enabled\",\"config.chat.customizations.promptMigration.enabl\
-  ed\",\"config.chat.subagentTool.customAgents\",\"config.github.copilot.nextEd\
-  itSuggestions.enabled\",\"config.markdown.experimental.richLinks.enabledcf\",\
-  \"config.python.analysis.enableMangleNamecf\",\"config.python.locator\",\"con\
-  fig.python.useEnvironmentsExtension\",\"config.sessions.layout.singlePaneDeta\
-  ilPanel\",\"config.workbench.editor.useModal\",\"config.workbench.experimenta\
-  l.modernUI\",\"copilotappmodcontextmenuenabled\",\"copilotappmodproblemsviewe\
-  nabledcf\",\"copilotchat.disableReplaceStringHealing\",\"copilotchat.hiddenMo\
-  delBEditTool\",\"copilotchat.ruffDiagnosticsCookbook\",\"copilotsearchagenten\
-  abled\",\"copilottransparenttokenrefresh\",\"copilot_ci\",\"cveremediatoragen\
-  tenabledcf\",\"dynamic_mcpcf\",\"extensionEnabledApiProposalsFallback\",\"fea\
-  tureflag-23-1\",\"github.copilot.chat.agentDebugLog.enabled\",\"github.copilo\
-  t.chat.agentDebugLog.fileLogging.enabled\",\"ideenablecopilotnes\",\"ideenabl\
-  ecopilotsemanticsearch\",\"livesharecontinuousaacf\",\"mindaroBinariesVersion\
-  \",\"pylancePyreflyVersion\",\"registerNuGetMcpServerEnabled\",\"suggestNativ\
-  ePreview\",\"workspace.embeddingIndex.automaticReindexingDelay\"],\"assignmen\
-  tContext\":\"vsliv368cf:30146710;binariesv615:30325510;nativeloc1:31344060;co\
-  pilot_t_ci:31333650;pythonrdcb7:31342333;6518g693:31463988;aj953862:31281341;\
-  envsactivate1:31551504;3efgi100_wstrepl:31403338;839jf696:31457053;ec5jj548:3\
-  1422691;cp_cls_t_966_ss:31526232;cp_cls_c_1081:31454833;ei9d7968:31496641;cp_\
-  cls_t_1082:31535311;logging_enabled_new:31498466;jb_cp_cls_t_632:31543129;ha6\
-  29193:31508444;jbcp_cls_pctr_t:31531130;cp_intellij_t_nes:31548657;ihg5j128:3\
-  1534457;enable_editor_pane_layout:31569726;allow-none:31555437;c7c27ce7:31554\
-  789;1h923230:31564177;0dg73464:31554319;treatment-23-1:31555779;unuse_dynamic\
-  _mcp:31555281;0d8dfbc3:31570291;0c1h4866:31566224;mangle-name-control:3157263\
-  3;2bfb8b39:31576696;\",\"configs\":[{\"Id\":\"vscode\",\"Parameters\":{\"conf\
-  ig.chat.agentHost.byokModels.enabled\":true,\"config.chat.customizations.prom\
-  ptMigration.enabled\":true,\"config.chat.subagentTool.customAgents\":true,\"c\
-  onfig.github.copilot.nextEditSuggestions.enabled\":true,\"config.markdown.exp\
-  erimental.richLinks.enabled\":false,\"config.python.analysis.enableMangleName\
-  \":false,\"config.python.locator\":\"native\",\"config.python.useEnvironments\
-  Extension\":true,\"config.sessions.layout.singlePaneDetailPanel\":true,\"conf\
-  ig.workbench.editor.useModal\":\"some\",\"config.workbench.experimental.moder\
-  nUI\":true,\"copilotappmodcontextmenuenabled\":true,\"copilotappmodproblemsvi\
-  ewenabled\":false,\"copilotchat.disableReplaceStringHealing\":true,\"copilotc\
-  hat.hiddenModelBEditTool\":\"with_replace_string\",\"copilotchat.ruffDiagnost\
-  icsCookbook\":true,\"copilotsearchagentenabled\":true,\"copilottransparenttok\
-  enrefresh\":true,\"copilot_ci\":true,\"cveremediatoragentenabled\":false,\"dy\
-  namic_mcp\":false,\"extensionEnabledApiProposalsFallback\":\"none\",\"feature\
-  flag-23-1\":true,\"github.copilot.chat.agentDebugLog.enabled\":true,\"github.\
-  copilot.chat.agentDebugLog.fileLogging.enabled\":true,\"ideenablecopilotnes\"\
-  :true,\"ideenablecopilotsemanticsearch\":true,\"livesharecontinuousaa\":false,\
-  \"mindaroBinariesVersion\":\"1.0.20210615.1\",\"pylancePyreflyVersion\":\"1.2\
-  .0-dev.2\",\"registerNuGetMcpServerEnabled\":true,\"suggestNativePreview\":tr\
-  ue,\"workspace.embeddingIndex.automaticReindexingDelay\":100000000}}]},\"PYTH\
-  ON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\MODERN-SZU-THESIS\
-  \":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\TE\
-  ST\\\\TEST\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DES\
-  KTOP\\\\SEQUOIA-SQ\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\
-  \\\\DESKTOP\\\\NODE-GDAL-ASYNC\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\\
-  USERS\\\\YUAN\\\\NODE-GDAL-ASYNC\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\
-  \\USERS\\\\YUAN\\\\DESKTOP\\\\GDAL-RS-NAPI\":true,\"PYTHON_WAS_DISCOVERY_TRIG\
-  GERED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\ACTIVATION_FILES\":true,\"preferredGl\
-  obalPyInterpreter\":{\"id\":\"C:\\\\USERS\\\\YUAN\\\\APPDATA\\\\ROAMING\\\\UV\
-  \\\\PYTHON\\\\CPYTHON-3.12.13-WINDOWS-X86_64-NONE\\\\PYTHON.EXE\",\"sysPrefix\
-  \":\"C:\\\\Users\\\\yuan\\\\AppData\\\\Roaming\\\\uv\\\\python\\\\cpython-3.1\
-  2.13-windows-x86_64-none\",\"envType\":\"Unknown\",\"envName\":\"\",\"envPath\
-  \":\"\",\"path\":\"C:\\\\Users\\\\yuan\\\\AppData\\\\Roaming\\\\uv\\\\python\\\
-  \\cpython-3.12.13-windows-x86_64-none\\\\python.exe\",\"architecture\":3,\"sy\
-  sVersion\":\"3.12.13 (main, Aug  7 2026, 02:26:41) [MSC v.1944 64 bit
+  \\\\RARS\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\\
+  DESKTOP\\\\深圳无人机飞行路线规划\",\"defaultValue\":false},{\"key\":\"WORKSPACE_FOLDER_\
+  INTERPRETER_PATH_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\深圳无人机飞行路线规划\"},{\"key\":\"\
+  PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\COURSE-REPORT\
+  \",\"defaultValue\":false},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_C:\\\
+  \\USERS\\\\YUAN\\\\DESKTOP\\\\COURSE-REPORT\"},{\"key\":\"PYTHON_WAS_DISCOVER\
+  Y_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\SMART-ARCHIVE-RAR\",\"defaultVa\
+  lue\":false},{\"key\":\"WORKSPACE_FOLDER_INTERPRETER_PATH_C:\\\\USERS\\\\YUAN\
+  \\\\DESKTOP\\\\SMART-ARCHIVE-RAR\"},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED\
+  _C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\RAR-RS\",\"defaultValue\":false},{\"key\":\
+  \"WORKSPACE_FOLDER_INTERPRETER_PATH_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\RAR-RS\
+  \"},{\"key\":\"remoteWorkspaceFolderKeysForWhichTheCopyIsDone_Key\",\"default\
+  Value\":[]},{\"key\":\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\\
+  DESKTOP\\\\VSCODE-SMART-ARCHIVE\",\"defaultValue\":false},{\"key\":\"WORKSPAC\
+  E_FOLDER_INTERPRETER_PATH_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\VSCODE-SMART-ARCH\
+  IVE\"},{\"key\":\"preferredGlobalPyInterpreter\"},{\"key\":\"isRemoteGlobalSe\
+  ttingCopiedKey\",\"defaultValue\":false},{\"key\":\"autoSelectionInterpreters\
+  QueriedOnce\"},{\"key\":\"PYTHON_EXTENSION_GLOBAL_STORAGE_KEYS\",\"defaultVal\
+  ue\":[]},{\"key\":\"SHELL_INTEGRATION_WORKING_KEY_powershellCore\"},{\"key\":\
+  \"PYTHON_ENV_INFO_CACHEv2\",\"defaultValue\":[]},{\"key\":\"VSCode.ABExp.Feat\
+  ureData\",\"defaultValue\":{\"features\":[]}}],\"PYTHON_WAS_DISCOVERY_TRIGGER\
+  ED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\VSCODE-SMART-ARCHIVE\":true,\"autoSelect\
+  ionInterpretersQueriedOnce\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\
+  \\\\YUAN\\\\DESKTOP\\\\RAR-RS\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\U\
+  SERS\\\\YUAN\\\\DESKTOP\\\\SMART-ARCHIVE-RAR\":true,\"PYTHON_WAS_DISCOVERY_TR\
+  IGGERED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\COURSE-REPORT\":true,\"PYTHON_WAS_D\
+  ISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\深圳无人机飞行路线规划\":true,\"PYT\
+  HON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\RARS\":true,\"P\
+  YTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DOWNLOADS\\\\VSCODE-1.13\
+  4.0\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\
+  \\CONTACTPUTIANHOSPITAL\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\
+  \\YUAN\\\\DESKTOP\\\\UVTEST\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USE\
+  RS\\\\YUAN\\\\APPDATA\\\\ROAMING\\\\UV\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERE\
+  D_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\TUBA-DOWNLOADER\":true,\"PYTHON_WAS_DISCO\
+  VERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\TUBAGREEN\":true,\"PYTHON_WA\
+  S_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\CODE-OSS-BUILD\":true,\
+  \"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\7-ZIP-ZSTD\
+  -NATIVE\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\
+  \\\\RAR-RS.WORKTREES\\\\PROJECT-ANALYSIS-AND-DIRECTION\":true,\"VSCode.ABExp.\
+  FeatureData\":{\"features\":[\"config.chat.agentHost.byokModels.enabled\",\"c\
+  onfig.chat.customizations.promptMigration.enabled\",\"config.chat.subagentToo\
+  l.customAgents\",\"config.github.copilot.nextEditSuggestions.enabled\",\"conf\
+  ig.markdown.experimental.richLinks.enabledcf\",\"config.python.analysis.enabl\
+  eMangleNamecf\",\"config.python.locator\",\"config.python.useEnvironmentsExte\
+  nsion\",\"config.sessions.layout.singlePaneDetailPanel\",\"config.workbench.e\
+  ditor.useModal\",\"config.workbench.experimental.modernUI\",\"copilotappmodco\
+  ntextmenuenabled\",\"copilotappmodproblemsviewenabledcf\",\"copilotchat.disab\
+  leReplaceStringHealing\",\"copilotchat.hiddenModelBEditTool\",\"copilotchat.r\
+  uffDiagnosticsCookbook\",\"copilotsearchagentenabled\",\"copilottransparentto\
+  kenrefresh\",\"copilot_ci\",\"cveremediatoragentenabledcf\",\"dynamic_mcpcf\",\
+  \"extensionEnabledApiProposalsFallback\",\"featureflag-23-1\",\"github.copilo\
+  t.chat.agentDebugLog.enabled\",\"github.copilot.chat.agentDebugLog.fileLoggin\
+  g.enabled\",\"ideenablecopilotnes\",\"ideenablecopilotsemanticsearch\",\"live\
+  sharecontinuousaacf\",\"mindaroBinariesVersion\",\"pylancePyreflyVersion\",\"\
+  registerNuGetMcpServerEnabled\",\"suggestNativePreview\",\"workspace.embeddin\
+  gIndex.automaticReindexingDelay\"],\"assignmentContext\":\"vsliv368cf:3014671\
+  0;binariesv615:30325510;nativeloc1:31344060;copilot_t_ci:31333650;pythonrdcb7\
+  :31342333;6518g693:31463988;aj953862:31281341;envsactivate1:31551504;3efgi100\
+  _wstrepl:31403338;839jf696:31457053;ec5jj548:31422691;cp_cls_t_966_ss:3152623\
+  2;cp_cls_c_1081:31454833;ei9d7968:31496641;cp_cls_t_1082:31535311;logging_ena\
+  bled_new:31498466;jb_cp_cls_t_632:31543129;ha629193:31508444;jbcp_cls_pctr_t:\
+  31531130;cp_intellij_t_nes:31548657;ihg5j128:31534457;enable_editor_pane_layo\
+  ut:31569726;allow-none:31555437;c7c27ce7:31554789;1h923230:31564177;0dg73464:\
+  31554319;treatment-23-1:31555779;unuse_dynamic_mcp:31555281;0d8dfbc3:31570291\
+  ;0c1h4866:31566224;mangle-name-control:31572633;2bfb8b39:31576696;\",\"configs\
+  \":[{\"Id\":\"vscode\",\"Parameters\":{\"config.chat.agentHost.byokModels.ena\
+  bled\":true,\"config.chat.customizations.promptMigration.enabled\":true,\"con\
+  fig.chat.subagentTool.customAgents\":true,\"config.github.copilot.nextEditSug\
+  gestions.enabled\":true,\"config.markdown.experimental.richLinks.enabled\":fa\
+  lse,\"config.python.analysis.enableMangleName\":false,\"config.python.locator\
+  \":\"native\",\"config.python.useEnvironmentsExtension\":true,\"config.sessio\
+  ns.layout.singlePaneDetailPanel\":true,\"config.workbench.editor.useModal\":\
+  \"some\",\"config.workbench.experimental.modernUI\":true,\"copilotappmodconte\
+  xtmenuenabled\":true,\"copilotappmodproblemsviewenabled\":false,\"copilotchat\
+  .disableReplaceStringHealing\":true,\"copilotchat.hiddenModelBEditTool\":\"wi\
+  th_replace_string\",\"copilotchat.ruffDiagnosticsCookbook\":true,\"copilotsea\
+  rchagentenabled\":true,\"copilottransparenttokenrefresh\":true,\"copilot_ci\"\
+  :true,\"cveremediatoragentenabled\":false,\"dynamic_mcp\":false,\"extensionEn\
+  abledApiProposalsFallback\":\"none\",\"featureflag-23-1\":true,\"github.copil\
+  ot.chat.agentDebugLog.enabled\":true,\"github.copilot.chat.agentDebugLog.file\
+  Logging.enabled\":true,\"ideenablecopilotnes\":true,\"ideenablecopilotsemanti\
+  csearch\":true,\"livesharecontinuousaa\":false,\"mindaroBinariesVersion\":\"1\
+  .0.20210615.1\",\"pylancePyreflyVersion\":\"1.2.0-dev.2\",\"registerNuGetMcpS\
+  erverEnabled\":true,\"suggestNativePreview\":true,\"workspace.embeddingIndex.\
+  automaticReindexingDelay\":100000000}}]},\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\
+  \\USERS\\\\YUAN\\\\DESKTOP\\\\MODERN-SZU-THESIS\":true,\"PYTHON_WAS_DISCOVERY\
+  _TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\TEST\\\\TEST\":true,\"PYTHON_WAS\
+  _DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\SEQUOIA-SQ\":true,\"PY\
+  THON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\NODE-GDAL-ASYNC\
+  \":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\NODE-GDAL-ASY\
+  NC\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\\
+  GDAL-RS-NAPI\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\YUAN\\\\D\
+  ESKTOP\\\\ACTIVATION_FILES\":true,\"preferredGlobalPyInterpreter\":{\"id\":\"\
+  C:\\\\USERS\\\\YUAN\\\\APPDATA\\\\ROAMING\\\\UV\\\\PYTHON\\\\CPYTHON-3.12.13-\
+  WINDOWS-X86_64-NONE\\\\PYTHON.EXE\",\"sysPrefix\":\"C:\\\\Users\\\\yuan\\\\Ap\
+  pData\\\\Roaming\\\\uv\\\\python\\\\cpython-3.12.13-windows-x86_64-none\",\"e\
+  nvType\":\"Unknown\",\"envName\":\"\",\"envPath\":\"\",\"path\":\"C:\\\\Users\
+  \\\\yuan\\\\AppData\\\\Roaming\\\\uv\\\\python\\\\cpython-3.12.13-windows-x86\
+  _64-none\\\\python.exe\",\"architecture\":3,\"sysVersion\":\"3.12.13 (main,
+  Aug  7 2026, 02:26:41) [MSC v.1944 64 bit
   (AMD64)]\",\"version\":{\"raw\":\"3.12.13\",\"major\":3,\"minor\":12,\"patch\
   \":13,\"build\":[],\"prerelease\":[\"final\",\"0\"]},\"displayName\":\"Python
   3.12.13 64-bit\",\"detailedDisplayName\":\"Python 3.12.13
@@ -477,9 +490,8 @@ ms-python.python: "{\"isRemoteGlobalSettingCopiedKey\":true,\"pylanceDefaultPro\
   me\":\"c:\\\\Users\\\\admin\\\\Desktop\\\\contactPutianHospital\\\\.venv\\\\S\
   cripts\\\\python.exe\",\"sysPrefix\":\"c:\\\\Users\\\\admin\\\\Desktop\\\\con\
   tactPutianHospital\\\\.venv\",\"ctime\":1794554811935,\"mtime\":1794554706729\
-  },\"searchLocation\":{\"$mid\":1,\"fsPath\":\"c:\\\\Users\\\\admin\\\\Desktop\
-  \\\\contactPutianHospital\",\"_sep\":1,\"path\":\"/c:/Users/admin/Desktop/con\
-  tactPutianHospital\",\"scheme\":\"file\"},\"display\":\"Python 3.12.16
+  },\"searchLocation\":\"file:///c%3A/Users/admin/Desktop/contactPutianHospital\
+  \",\"display\":\"Python 3.12.16
   ('.venv')\",\"version\":{\"major\":3,\"minor\":12,\"micro\":16,\"release\":{\
   \"level\":\"final\",\"serial\":0},\"sysVersion\":\"3.12.16 (main, Oct 26 2026,
   14:10:56) [MSC v.1944 64 bit
@@ -491,25 +503,41 @@ ms-python.python: "{\"isRemoteGlobalSettingCopiedKey\":true,\"pylanceDefaultPro\
   \\ghlab\\\\.venv\",\"kind\":\"virt-venv\",\"executable\":{\"filename\":\"c:\\\
   \\Users\\\\admin\\\\Desktop\\\\ghlab\\\\.venv\\\\Scripts\\\\python.exe\",\"sy\
   sPrefix\":\"c:\\\\Users\\\\admin\\\\Desktop\\\\ghlab\\\\.venv\",\"ctime\":179\
-  5607200633,\"mtime\":1795174824499},\"searchLocation\":{\"$mid\":1,\"fsPath\":\
-  \"c:\\\\Users\\\\admin\\\\Desktop\\\\ghlab\",\"_sep\":1,\"path\":\"/c:/Users/\
-  admin/Desktop/ghlab\",\"scheme\":\"file\"},\"display\":\"Python 3.12.16
+  5607200633,\"mtime\":1795174824499},\"searchLocation\":\"file:///c%3A/Users/a\
+  dmin/Desktop/ghlab\",\"display\":\"Python 3.12.16
   ('.venv')\",\"version\":{\"major\":3,\"minor\":12,\"micro\":16,\"release\":{\
   \"level\":\"final\",\"serial\":0},\"sysVersion\":\"3.12.16 (main, Oct 26 2026,
   14:10:56) [MSC v.1944 64 bit
   (AMD64)]\"},\"arch\":3,\"distro\":{\"org\":\"\"},\"source\":[],\"type\":\"Vir\
   tual\",\"id\":\"C:\\\\USERS\\\\ADMIN\\\\DESKTOP\\\\GHLAB\\\\.VENV\\\\SCRIPTS\\\
   \\PYTHON.EXE\",\"detailedDisplayName\":\"Python 3.12.16 ('.venv':
+  venv)\"},{\"name\":\".venv\",\"location\":\"c:\\\\Users\\\\admin\\\\Downloads\
+  \\\\course-report-main\\\\GNSS原理与应用\\\\作业1\\\\.venv\",\"kind\":\"virt-venv\",\
+  \"executable\":{\"filename\":\"c:\\\\Users\\\\admin\\\\Downloads\\\\course-re\
+  port-main\\\\GNSS原理与应用\\\\作业1\\\\.venv\\\\Scripts\\\\python.exe\",\"sysPrefix\
+  \":\"c:\\\\Users\\\\admin\\\\Downloads\\\\course-report-main\\\\GNSS原理与应用\\\\\
+  作业1\\\\.venv\",\"ctime\":1796304464127,\"mtime\":1796304464126},\"searchLocat\
+  ion\":\"file:///c%3A/Users/admin/Downloads/course-report-main/GNSS%E5%8E%9F%E\
+  7%90%86%E4%B8%8E%E5%BA%94%E7%94%A8/%E4%BD%9C%E4%B8%9A1\",\"display\":\"Python
+  3.12.16
+  ('.venv')\",\"version\":{\"major\":3,\"minor\":12,\"micro\":16,\"release\":{\
+  \"level\":\"final\",\"serial\":0},\"sysVersion\":\"3.12.16 (main, Oct 26 2026,
+  14:10:56) [MSC v.1944 64 bit
+  (AMD64)]\"},\"arch\":3,\"distro\":{\"org\":\"\"},\"source\":[],\"type\":\"Vir\
+  tual\",\"id\":\"C:\\\\USERS\\\\ADMIN\\\\DOWNLOADS\\\\COURSE-REPORT-MAIN\\\\GN\
+  SS原理与应用\\\\作业1\\\\.VENV\\\\SCRIPTS\\\\PYTHON.EXE\",\"detailedDisplayName\":\"\
+  Python 3.12.16 ('.venv':
   venv)\"}],\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\ADMIN\\\\DESKTOP\\\
   \\SOME-OFFICE\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\\ADMIN\\\
   \\DESKTOP\\\\GDAL-NODE\":true,\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\
   \\ADMIN\\\\DESKTOP\\\\DEBUG-TEST\\\\DEBUG-TEST\":true,\"remoteWorkspaceFolder\
-  KeysForWhichTheCopyIsDone_Key\":[\"C:\\\\USERS\\\\ADMIN\\\\DESKTOP\\\\CMAKE-T\
-  EST\",\"C:\\\\USERS\\\\ADMIN\\\\DESKTOP\\\\DEBUG-TEST\\\\DEBUG-TEST\",\"C:\\\
-  \\USERS\\\\ADMIN\\\\DESKTOP\\\\GDAL-NODE\",\"C:\\\\USERS\\\\ADMIN\\\\DESKTOP\\\
-  \\SOME-OFFICE\",\"C:\\\\USERS\\\\ADMIN\\\\DESKTOP\\\\7-ZIP-ZSTD\",\"C:\\\\USE\
-  RS\\\\ADMIN\\\\DOWNLOADS\",\"C:\\\\USERS\\\\ADMIN\\\\DESKTOP\\\\7-ZIP-ZSTD-NA\
-  TIVE\",\"C:\\\\USERS\\\\ADMIN\\\\IDEAPROJECTS\\\\UNTITLED1\",\"C:\\\\USERS\\\
+  KeysForWhichTheCopyIsDone_Key\":[\"C:\\\\USERS\\\\ADMIN\\\\DOWNLOADS\\\\COURS\
+  E-REPORT-MAIN\\\\GNSS原理与应用\\\\作业1\",\"C:\\\\USERS\\\\ADMIN\\\\DESKTOP\\\\CMAK\
+  E-TEST\",\"C:\\\\USERS\\\\ADMIN\\\\DESKTOP\\\\DEBUG-TEST\\\\DEBUG-TEST\",\"C:\
+  \\\\USERS\\\\ADMIN\\\\DESKTOP\\\\GDAL-NODE\",\"C:\\\\USERS\\\\ADMIN\\\\DESKTOP\
+  \\\\SOME-OFFICE\",\"C:\\\\USERS\\\\ADMIN\\\\DESKTOP\\\\7-ZIP-ZSTD\",\"C:\\\\U\
+  SERS\\\\ADMIN\\\\DOWNLOADS\",\"C:\\\\USERS\\\\ADMIN\\\\DESKTOP\\\\7-ZIP-ZSTD-\
+  NATIVE\",\"C:\\\\USERS\\\\ADMIN\\\\IDEAPROJECTS\\\\UNTITLED1\",\"C:\\\\USERS\\\
   \\ADMIN\\\\DESKTOP\\\\VSCODE-SMART-ARCHIVE\",\"C:\\\\USERS\\\\ADMIN\\\\DESKTOP\
   \\\\RAR-RS\",\"C:\\\\USERS\\\\ADMIN\\\\DESKTOP\\\\CONTACTPUTIANHOSPITAL\",\"C:\
   \\\\USERS\\\\ADMIN\\\\DESKTOP\\\\RS_DEBUG_TEST\",\"C:\\\\USERS\\\\ADMIN\\\\DE\
@@ -530,17 +558,18 @@ ms-python.python: "{\"isRemoteGlobalSettingCopiedKey\":true,\"pylanceDefaultPro\
   \"C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\深圳无人机飞行路线规划\",\"C:\\\\USERS\\\\YUAN\\\\DE\
   SKTOP\\\\COURSE-REPORT\",\"C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\SMART-ARCHIVE-RAR\
   \",\"C:\\\\USERS\\\\YUAN\\\\DESKTOP\\\\RAR-RS\",\"C:\\\\USERS\\\\YUAN\\\\DESK\
-  TOP\\\\VSCODE-SMART-ARCHIVE\"]}"
+  TOP\\\\VSCODE-SMART-ARCHIVE\"],\"PYTHON_WAS_DISCOVERY_TRIGGERED_C:\\\\USERS\\\
+  \\ADMIN\\\\DOWNLOADS\\\\COURSE-REPORT-MAIN\\\\GNSS原理与应用\\\\作业1\":true}"
 ms-python.vscode-python-envs: '{"globalSettingsMigration.systemEnvManagerRemoved":true,"ms-python.vscode-python-envs:system:GLOBAL_SELECTED":"c:\\Users\\admin\\AppData\\Roaming\\uv\\python\\cpython-3.12.16-windows-x86_64-none\\python.exe"}'
 ms-toolsai.jupyter: '{"CACHE_KEY_FOR_JUPYTER_KERNELSPEC_ROOT_PATH.":"file:///c%3A/Users/yuan/AppData/Roaming/jupyter/kernels","INTERPRETER_PATH_WAS_SELECTED_FOR_JUPYTER_SERVER":true}'
 ms-vscode-remote.remote-containers: '{"VSCode.ABExp.FeatureData":{"features":["config.chat.agentHost.byokModels.enabled","config.chat.customizations.promptMigration.enabled","config.chat.subagentTool.customAgents","config.github.copilot.nextEditSuggestions.enabled","config.markdown.experimental.richLinks.enabledcf","config.sessions.layout.singlePaneDetailPanel","config.workbench.editor.useModal","config.workbench.experimental.modernUI","copilotappmodcontextmenuenabled","copilotappmodproblemsviewenabledcf","copilotchat.disableReplaceStringHealing","copilotchat.hiddenModelBEditTool","copilotsearchagentenabled","copilottransparenttokenrefresh","copilot_ci","cveremediatoragentenabledcf","dynamic_mcpcf","extensionEnabledApiProposalsFallback","featureflag-23-1","github.copilot.chat.agentDebugLog.enabled","github.copilot.chat.agentDebugLog.fileLogging.enabled","ideenablecopilotnes","ideenablecopilotsemanticsearch","livesharecontinuousaacf","mindaroBinariesVersion","registerNuGetMcpServerEnabled","suggestNativePreview","workspace.embeddingIndex.automaticReindexingDelay"],"assignmentContext":"vsliv368cf:30146710;binariesv615:30325510;copilot_t_ci:31333650;6518g693:31463988;aj953862:31281341;3efgi100_wstrepl:31403338;839jf696:31457053;ec5jj548:31422691;cp_cls_t_966_ss:31526232;cp_cls_c_1081:31454833;ei9d7968:31496641;cp_cls_t_1082:31535311;logging_enabled_new:31498466;jb_cp_cls_t_632:31543129;ha629193:31508444;jbcp_cls_pctr_t:31531130;cp_intellij_t_nes:31548657;ihg5j128:31534457;enable_editor_pane_layout:31569726;allow-none:31555437;c7c27ce7:31554789;1h923230:31564177;treatment-23-1:31555779;unuse_dynamic_mcp:31555281;0d8dfbc3:31570291;0c1h4866:31566224;2bfb8b39:31576696;","configs":[{"Id":"vscode","Parameters":{"config.chat.agentHost.byokModels.enabled":true,"config.chat.customizations.promptMigration.enabled":true,"config.chat.subagentTool.customAgents":true,"config.github.copilot.nextEditSuggestions.enabled":true,"config.markdown.experimental.richLinks.enabled":false,"config.sessions.layout.singlePaneDetailPanel":true,"config.workbench.editor.useModal":"some","config.workbench.experimental.modernUI":true,"copilotappmodcontextmenuenabled":true,"copilotappmodproblemsviewenabled":false,"copilotchat.disableReplaceStringHealing":true,"copilotchat.hiddenModelBEditTool":"with_replace_string","copilotsearchagentenabled":true,"copilottransparenttokenrefresh":true,"copilot_ci":true,"cveremediatoragentenabled":false,"dynamic_mcp":false,"extensionEnabledApiProposalsFallback":"none","featureflag-23-1":true,"github.copilot.chat.agentDebugLog.enabled":true,"github.copilot.chat.agentDebugLog.fileLogging.enabled":true,"ideenablecopilotnes":true,"ideenablecopilotsemanticsearch":true,"livesharecontinuousaa":false,"mindaroBinariesVersion":"1.0.20210615.1","registerNuGetMcpServerEnabled":true,"suggestNativePreview":true,"workspace.embeddingIndex.automaticReindexingDelay":100000000}}]}}'
-ms-vscode-remote.remote-wsl: '{"wsl.downloadInProgress":true,"wsl.lastUpdateCheck":1796038420690,"VSCode.ABExp.FeatureData":{"features":["config.chat.agentHost.byokModels.enabled","config.chat.customizations.promptMigration.enabled","config.chat.subagentTool.customAgents","config.github.copilot.nextEditSuggestions.enabled","config.markdown.experimental.richLinks.enabledcf","config.sessions.layout.singlePaneDetailPanel","config.workbench.editor.useModal","config.workbench.experimental.modernUI","copilotappmodcontextmenuenabled","copilotappmodproblemsviewenabledcf","copilotchat.disableReplaceStringHealing","copilotchat.hiddenModelBEditTool","copilotsearchagentenabled","copilottransparenttokenrefresh","copilot_ci","cveremediatoragentenabledcf","dynamic_mcpcf","extensionEnabledApiProposalsFallback","featureflag-23-1","github.copilot.chat.agentDebugLog.enabled","github.copilot.chat.agentDebugLog.fileLogging.enabled","ideenablecopilotnes","ideenablecopilotsemanticsearch","livesharecontinuousaacf","mindaroBinariesVersion","registerNuGetMcpServerEnabled","suggestNativePreview","workspace.embeddingIndex.automaticReindexingDelay"],"assignmentContext":"vsliv368cf:30146710;binariesv615:30325510;copilot_t_ci:31333650;6518g693:31463988;aj953862:31281341;3efgi100_wstrepl:31403338;839jf696:31457053;ec5jj548:31422691;cp_cls_t_966_ss:31526232;cp_cls_c_1081:31454833;ei9d7968:31496641;cp_cls_t_1082:31535311;logging_enabled_new:31498466;jb_cp_cls_t_632:31543129;ha629193:31508444;jbcp_cls_pctr_t:31531130;cp_intellij_t_nes:31548657;ihg5j128:31534457;enable_editor_pane_layout:31569726;allow-none:31555437;c7c27ce7:31554789;1h923230:31564177;treatment-23-1:31555779;unuse_dynamic_mcp:31555281;0d8dfbc3:31570291;0c1h4866:31566224;2bfb8b39:31576696;","configs":[{"Id":"vscode","Parameters":{"config.chat.agentHost.byokModels.enabled":true,"config.chat.customizations.promptMigration.enabled":true,"config.chat.subagentTool.customAgents":true,"config.github.copilot.nextEditSuggestions.enabled":true,"config.markdown.experimental.richLinks.enabled":false,"config.sessions.layout.singlePaneDetailPanel":true,"config.workbench.editor.useModal":"some","config.workbench.experimental.modernUI":true,"copilotappmodcontextmenuenabled":true,"copilotappmodproblemsviewenabled":false,"copilotchat.disableReplaceStringHealing":true,"copilotchat.hiddenModelBEditTool":"with_replace_string","copilotsearchagentenabled":true,"copilottransparenttokenrefresh":true,"copilot_ci":true,"cveremediatoragentenabled":false,"dynamic_mcp":false,"extensionEnabledApiProposalsFallback":"none","featureflag-23-1":true,"github.copilot.chat.agentDebugLog.enabled":true,"github.copilot.chat.agentDebugLog.fileLogging.enabled":true,"ideenablecopilotnes":true,"ideenablecopilotsemanticsearch":true,"livesharecontinuousaa":false,"mindaroBinariesVersion":"1.0.20210615.1","registerNuGetMcpServerEnabled":true,"suggestNativePreview":true,"workspace.embeddingIndex.automaticReindexingDelay":100000000}}]},"wsl.latestDownloadedCommit":"661626d0e72f97806550790a98fb87116c9db825"}'
+ms-vscode-remote.remote-wsl: '{"wsl.downloadInProgress":false,"wsl.lastUpdateCheck":1796304744074,"VSCode.ABExp.FeatureData":{"features":["config.chat.agentHost.byokModels.enabled","config.chat.customizations.promptMigration.enabled","config.chat.subagentTool.customAgents","config.github.copilot.nextEditSuggestions.enabled","config.markdown.experimental.richLinks.enabledcf","config.sessions.layout.singlePaneDetailPanel","config.workbench.editor.useModal","config.workbench.experimental.modernUI","copilotappmodcontextmenuenabled","copilotappmodproblemsviewenabledcf","copilotchat.disableReplaceStringHealing","copilotchat.hiddenModelBEditTool","copilotsearchagentenabled","copilottransparenttokenrefresh","copilot_ci","cveremediatoragentenabledcf","dynamic_mcpcf","extensionEnabledApiProposalsFallback","featureflag-23-1","github.copilot.chat.agentDebugLog.enabled","github.copilot.chat.agentDebugLog.fileLogging.enabled","ideenablecopilotnes","ideenablecopilotsemanticsearch","livesharecontinuousaacf","mindaroBinariesVersion","registerNuGetMcpServerEnabled","suggestNativePreview","workspace.embeddingIndex.automaticReindexingDelay"],"assignmentContext":"vsliv368cf:30146710;binariesv615:30325510;copilot_t_ci:31333650;6518g693:31463988;aj953862:31281341;3efgi100_wstrepl:31403338;839jf696:31457053;ec5jj548:31422691;cp_cls_t_966_ss:31526232;cp_cls_c_1081:31454833;ei9d7968:31496641;cp_cls_t_1082:31535311;logging_enabled_new:31498466;jb_cp_cls_t_632:31543129;ha629193:31508444;jbcp_cls_pctr_t:31531130;cp_intellij_t_nes:31548657;ihg5j128:31534457;enable_editor_pane_layout:31569726;allow-none:31555437;c7c27ce7:31554789;1h923230:31564177;treatment-23-1:31555779;unuse_dynamic_mcp:31555281;0d8dfbc3:31570291;0c1h4866:31566224;2bfb8b39:31576696;","configs":[{"Id":"vscode","Parameters":{"config.chat.agentHost.byokModels.enabled":true,"config.chat.customizations.promptMigration.enabled":true,"config.chat.subagentTool.customAgents":true,"config.github.copilot.nextEditSuggestions.enabled":true,"config.markdown.experimental.richLinks.enabled":false,"config.sessions.layout.singlePaneDetailPanel":true,"config.workbench.editor.useModal":"some","config.workbench.experimental.modernUI":true,"copilotappmodcontextmenuenabled":true,"copilotappmodproblemsviewenabled":false,"copilotchat.disableReplaceStringHealing":true,"copilotchat.hiddenModelBEditTool":"with_replace_string","copilotsearchagentenabled":true,"copilottransparenttokenrefresh":true,"copilot_ci":true,"cveremediatoragentenabled":false,"dynamic_mcp":false,"extensionEnabledApiProposalsFallback":"none","featureflag-23-1":true,"github.copilot.chat.agentDebugLog.enabled":true,"github.copilot.chat.agentDebugLog.fileLogging.enabled":true,"ideenablecopilotnes":true,"ideenablecopilotsemanticsearch":true,"livesharecontinuousaa":false,"mindaroBinariesVersion":"1.0.20210615.1","registerNuGetMcpServerEnabled":true,"suggestNativePreview":true,"workspace.embeddingIndex.automaticReindexingDelay":100000000}}]},"wsl.latestDownloadedCommit":"661626d0e72f97806550790a98fb87116c9db825"}'
 ms-vscode.cmake-tools: '{"c:\\Users\\yuan\\Desktop\\深圳无人机飞行路线规划activeVariantSettings":[["buildType","debug"]],"kitsVersionSaved":2,"c:\\Users\\yuan\\Desktop\\rar-rsactiveVariantSettings":[["buildType","debug"]],"c:\\Users\\yuan\\Desktop\\node-gdal-asyncactiveVariantSettings":[["buildType","debug"]],"c:\\Users\\yuan\\node-gdal-asyncactiveVariantSettings":[["buildType","debug"]],"c:\\Users\\yuan\\Desktop\\gdal-rs-napiactiveVariantSettings":[["buildType","debug"]],"c:\\Users\\yuan\\Desktop\\keepassxcactiveVariantSettings":[["buildType","debug"]],"c:\\Users\\admin\\Desktop\\java-testactiveVariantSettings":[["buildType","debug"]],"c:\\Users\\admin\\Desktop\\module-testactiveVariantSettings":[["buildType","debug"]],"c:\\Users\\admin\\IdeaProjects\\untitled1activeVariantSettings":[["buildType","debug"]],"c:\\Users\\admin\\Desktop\\rar-rsactiveVariantSettings":[["buildType","debug"]],"c:\\Users\\admin\\Desktop\\debug-test\\debug-testactiveVariantSettings":[["buildType","debug"]],"c:\\Users\\admin\\Desktop\\cmake-testactiveVariantSettings":[["buildType","debug"]],"c:\\Users\\admin\\Desktop\\cmake-testactiveKitName":"__unspec__"}'
 ms-vscode.remote-repositories: '{"version":"0.44.0"}'
 ms-vscode.remote-server: '{"tunnelClearSessionOnNextProvider":false,"remote-tunnels.folder-history":{}}'
 myriad-dreamin.tinymist: '{"tinymist.gpuViewer.windowState.v1":{"schema_version":1,"window":{"inner_width":1000,"inner_height":1055,"outer_x":920,"outer_y":0}}}'
 oven.bun-vscode: '{"BUN_INSPECT_CONNECT_TO":{"type":"tcp","port":64471}}'
-redhat.vscode-yaml: '{"json-schema-key":{"https://www.schemastore.org/github-workflow.json":{"eTag":"W/\"6b08ca5d-1d658\"","schemaPath":"c:\\Users\\admin\\AppData\\Roaming\\Code\\User\\globalStorage\\redhat.vscode-yaml\\schemas_cache\\00db8df54019c8e656b5f465c5efa835"},"https://www.schemastore.org/dependabot-2.0.json":{"eTag":"W/\"6aff8e7b-cd67\"","schemaPath":"c:\\Users\\admin\\AppData\\Roaming\\Code\\User\\globalStorage\\redhat.vscode-yaml\\schemas_cache\\94d7b443ca5ff799b042adc3d4a97c08"}}}'
+redhat.vscode-yaml: '{"json-schema-key":{"https://www.schemastore.org/github-workflow.json":{"eTag":"W/\"6b10477c-1d658\"","schemaPath":"c:\\Users\\admin\\AppData\\Roaming\\Code\\User\\globalStorage\\redhat.vscode-yaml\\schemas_cache\\00db8df54019c8e656b5f465c5efa835"},"https://www.schemastore.org/dependabot-2.0.json":{"eTag":"W/\"6aff8e7b-cd67\"","schemaPath":"c:\\Users\\admin\\AppData\\Roaming\\Code\\User\\globalStorage\\redhat.vscode-yaml\\schemas_cache\\94d7b443ca5ff799b042adc3d4a97c08"}}}'
 ShahilKumar.docxreader: '{"hasShownWelcome":true}'
 shd101wyy.markdown-preview-enhanced: '{"markdown-preview-enhanced.ownedEditorAssociations":[]}'
 vadimcn.vscode-lldb: '{"lastLaunchedVersion":"1.12.3"}'
@@ -800,17 +829,17 @@ workbench.auxiliarybar.placeholderPanels: '[{"id":"workbench.panel.chat","themeI
   Code","isBuiltin":false},{"id":"workbench.viewContainer.agentSessions","isBuiltin":false},{"id":"workbench.view.extension.claude-dev-ActivityBar","isBuiltin":false},{"id":"workbench.view.extension.markdown-preview-enhanced-side-panel","iconUrl":{"$mid":1,"path":"%%EXTENSION_DATA_PATH%%/shd101wyy.markdown-preview-enhanced-0.8.41/media/side-panel-preview.svg","scheme":"file"},"name":"Markdown
   Preview","isBuiltin":false,"views":[{"when":"!markdown-preview-enhanced.doesNotSupportSecondarySidebar"}]},{"id":"workbench.view.extension.claude-sidebar-secondary","isBuiltin":false},{"id":"workbench.view.extension.commandcode-secondary","name":"Command
   Code","isBuiltin":false}]'
-workbench.auxiliaryBar.size: "185"
-workbench.editor.languageDetectionOpenedLanguages.global: '[["typescript",true],["typst",true],["code-text-binary",true],["properties",true],["plaintext",true],["python",true],["toml",true],["yaml",true],["rust",true],["markdown",true],["powershell",true],["jsonc",true]]'
+workbench.auxiliaryBar.size: "182"
+workbench.editor.languageDetectionOpenedLanguages.global: '[["python",true],["typst",true],["html",true],["jsonc",true],["json",true],["plaintext",true],["javascript",true],["rust",true],["yaml",true],["shellscript",true],["markdown",true],["toml",true]]'
 workbench.explorer.views.state.hidden: '[{"id":"outline","isHidden":false,"order":2},{"id":"timeline","isHidden":false,"order":3},{"id":"workbench.explorer.openEditorsView","isHidden":false,"order":1},{"id":"workbench.explorer.fileView","isHidden":false,"order":0},{"id":"npm","isHidden":true,"order":4},{"id":"dartDependencyTree","isHidden":false},{"id":"xmlTreeView","isHidden":false,"order":6},{"id":"clangd.typeHierarchyView","isHidden":false,"order":10},{"id":"clangd.memoryUsage","isHidden":false,"order":11},{"id":"clangd.ast","isHidden":false,"order":12},{"id":"asm-code-lens.calcview-explorer","isHidden":false},{"id":"rustDependencies","isHidden":true,"order":13},{"id":"workbench.explorer.emptyView","isHidden":false},{"id":"claude-dev.SidebarProvider","isHidden":false},{"id":"latex-workshop-commands","isHidden":false},{"id":"latex-workshop-structure","isHidden":false},{"id":"latex-workshop-snippet-view","isHidden":false},{"id":"thunder-client-sidebar","isHidden":false},{"id":"workbench.panel.markers.view","isHidden":false,"order":1},{"id":"miseTasksView","isHidden":false},{"id":"miseToolsView","isHidden":false},{"id":"miseEnvsView","isHidden":false},{"id":"gl.chatView","isHidden":false},{"id":"issuesAndMrs","isHidden":false},{"id":"gl.webview.duo-chat-v2","isHidden":false},{"id":"remoteSecurityScanning","isHidden":false},{"id":"currentBranchInfo","isHidden":false},{"id":"gl.webview.agentic-tabs","isHidden":false},{"id":"foundProjects","isHidden":false},{"id":"run-config","isHidden":false},{"id":"bazelWorkspace","isHidden":false,"order":5},{"id":"claudeVSCodeSidebarSecondary","isHidden":false},{"id":"dubDependencies","isHidden":false},{"id":"nim","isHidden":false},{"id":"leanModuleHierarchy","isHidden":false,"order":9},{"id":"gitlens.views.home","isHidden":false},{"id":"gitlens.views.launchpad","isHidden":false},{"id":"gitlens.views.drafts","isHidden":false},{"id":"gitlens.views.workspaces","isHidden":false},{"id":"gitlens.views.commitDetails","isHidden":false},{"id":"gitlens.views.pullRequest","isHidden":false},{"id":"gitlens.views.lineHistory","isHidden":false},{"id":"gitlens.views.fileHistory","isHidden":false},{"id":"gitlens.views.timeline","isHidden":false},{"id":"gitlens.views.searchAndCompare","isHidden":false},{"id":"gitlens.views.patchDetails","isHidden":false},{"id":"gitlens.views.graph","isHidden":false},{"id":"gitlens.views.graphDetails","isHidden":false},{"id":"dbcode.connections.view","isHidden":false},{"id":"dbcode.tunnels.view","isHidden":false},{"id":"dbcode.authProfiles.view","isHidden":false},{"id":"dbcode.library.view","isHidden":false},{"id":"dbcode.history.view","isHidden":false},{"id":"dbcode.account.view","isHidden":false},{"id":"dbcode.streams.view","isHidden":false},{"id":"dbcode.panelView","isHidden":false},{"id":"resource-table-view","isHidden":false},{"id":"zowe.ds.explorer","isHidden":false},{"id":"zowe.uss.explorer","isHidden":false},{"id":"zowe.jobs.explorer","isHidden":false},{"id":"zowe-resources","isHidden":false},{"id":"zosconsole","isHidden":false},{"id":"overleaf-workshop.projectHistory","isHidden":false},{"id":"overleaf-workshop.chatWebview","isHidden":false},{"id":"overleaf-workshop.projectManager","isHidden":false},{"id":"gitlens.views.welcome","isHidden":false},{"id":"dependencies","isHidden":false},{"id":"cell-tag","isHidden":false},{"id":"go.explorer","isHidden":false,"order":7},{"id":"go.package.outline","isHidden":false,"order":8},{"id":"nrf-connect.welcomeView","isHidden":false},{"id":"nrf-connect.allAppsView","isHidden":false},{"id":"nrf-connect.detailsView","isHidden":false},{"id":"nrf-connect.actionsView","isHidden":false},{"id":"nrf-connect.devicesView","isHidden":false},{"id":"nrf-device-tree-file-build-context.ctx","isHidden":false},{"id":"trond-snekvik.devicetree.files.ctx","isHidden":false},{"id":"trond-snekvik.devicetree.ctx","isHidden":false},{"id":"nrf-devicetree.editor.nodeTree","isHidden":false},{"id":"bookReaderList","isHidden":false},{"id":"bookReaderSidebar","isHidden":false},{"id":"any-reader-webview","isHidden":false},{"id":"book-reader-webview","isHidden":false},{"id":"qtLivePreview.projectExplorer","isHidden":false},{"id":"claudeVSCodeSidebar","isHidden":false},{"id":"claudeVSCodeSessionsList","isHidden":false},{"id":"projectPanel","isHidden":false},{"id":"tinymist.side-symbol-view","isHidden":false},{"id":"tinymist.dev-kit","isHidden":false},{"id":"tinymist.tool-view","isHidden":false},{"id":"tinymist.package-view","isHidden":false},{"id":"tinymist.preview.content-preview","isHidden":false},{"id":"tinymist.label-view","isHidden":false},{"id":"tinymist.preview.outline","isHidden":false},{"id":"kilo-code.SidebarProvider","isHidden":false},{"id":"javaProjectExplorer","isHidden":false,"order":14},{"id":"spring.apps","isHidden":false},{"id":"spring.beans","isHidden":false},{"id":"spring.mappings","isHidden":false},{"id":"spring.properties","isHidden":false},{"id":"spring.memoryView","isHidden":false},{"id":"mavenProjects","isHidden":false,"order":15},{"id":"explorer.spring","isHidden":false},{"id":"gistpad.gists","isHidden":false},{"id":"gistpad.repos","isHidden":false},{"id":"gistpad.showcase","isHidden":false},{"id":"leetCodeExplorer","isHidden":false},{"id":"sqltoolsViewConnectionExplorer","isHidden":false},{"id":"sqltoolsViewBookmarksExplorer","isHidden":false},{"id":"sqltoolsViewHistoryExplorer","isHidden":false},{"id":"copilot-chat","isHidden":false},{"id":"context-inspector","isHidden":false},{"id":"conanDependencies","isHidden":false},{"id":"latex-workshop-math-symbols","isHidden":false},{"id":"j2k.accepted","isHidden":false},{"id":"j2k.completed","isHidden":false},{"id":"j2k.queue","isHidden":false},{"id":"intellij-git.logView","isHidden":false},{"id":"intelligit.commitPanel","isHidden":false},{"id":"intelligit.sidebarGraph","isHidden":false},{"id":"intelligit.mergeConflicts","isHidden":false},{"id":"intelligit.fileCountBadge","isHidden":false},{"id":"intelligit.commitGraph","isHidden":false},{"id":"commandcode.chatViewSecondary","isHidden":false},{"id":"commandcode.sessions","isHidden":false},{"id":"idl-tree","isHidden":false},{"id":"resharper.solutionExplorer","isHidden":false},{"id":"gradleTasksView","isHidden":false},{"id":"gradleDefaultProjectsView","isHidden":false},{"id":"recentTasksView","isHidden":false},{"id":"gradleDaemonsView","isHidden":false}]'
 workbench.newDefaultThemeNotification: "true"
 workbench.panel.alignment: center
 workbench.panel.chat.hidden: '[{"id":"workbench.panel.chat.view.copilot","isHidden":false},{"id":"workbench.panel.chat.updateRequired","isHidden":false}]'
-workbench.panel.lastNonMaximizedHeight: "499"
+workbench.panel.lastNonMaximizedHeight: "633"
 workbench.panel.lastNonMaximizedWidth: "300"
 workbench.panel.markers.hidden: '[{"id":"workbench.panel.markers.view","isHidden":false}]'
 workbench.panel.output.hidden: '[{"id":"workbench.panel.output","isHidden":false}]'
-workbench.panel.pinnedPanels: '[{"id":"workbench.panel.markers","pinned":true,"visible":false,"order":0},{"id":"workbench.panel.output","pinned":true,"visible":false,"order":1},{"id":"workbench.panel.repl","pinned":true,"visible":false,"order":2},{"id":"terminal","pinned":true,"visible":false,"order":3},{"id":"~remote.forwardedPortsContainer","pinned":true,"visible":false,"order":5},{"id":"workbench.view.extension.gitlensPanel","pinned":true,"visible":false,"order":6},{"id":"workbench.view.extension.refactoringConflicts","pinned":true,"visible":false,"order":7},{"id":"workbench.view.extension.valueTracking","pinned":true,"visible":false,"order":8},{"id":"workbench.view.extension.jupyter-variables","pinned":true,"visible":false,"order":9},{"id":"workbench.view.extension.gitlens","pinned":true,"visible":false,"order":8},{"id":"refactorPreview","pinned":true,"visible":false}]'
+workbench.panel.pinnedPanels: '[{"id":"workbench.panel.markers","pinned":true,"visible":false,"order":0},{"id":"workbench.panel.output","pinned":true,"visible":false,"order":1},{"id":"workbench.panel.repl","pinned":true,"visible":false,"order":2},{"id":"terminal","pinned":true,"visible":false,"order":3},{"id":"~remote.forwardedPortsContainer","pinned":true,"visible":false,"order":5},{"id":"workbench.view.extension.gitlensPanel","pinned":true,"visible":false,"order":6},{"id":"workbench.view.extension.refactoringConflicts","pinned":true,"visible":false,"order":8},{"id":"workbench.view.extension.valueTracking","pinned":true,"visible":false,"order":9},{"id":"workbench.view.extension.jupyter-variables","pinned":true,"visible":false,"order":10},{"id":"workbench.view.extension.gitlens","pinned":true,"visible":false,"order":8},{"id":"workbench.view.extension.hediet-vscode-drawio-xml","pinned":true,"visible":false,"order":7},{"id":"refactorPreview","pinned":true,"visible":false}]'
 workbench.panel.placeholderPanels: '[{"id":"workbench.panel.markers","themeIcon":{"id":"markers-view-icon"},"name":"Problems","isBuiltin":true,"views":[{}]},{"id":"workbench.panel.output","themeIcon":{"id":"output-view-icon"},"name":"Output","isBuiltin":true,"views":[{}]},{"id":"workbench.panel.repl","themeIcon":{"id":"debug-console-view-icon"},"name":"Debug
   Console","isBuiltin":true,"views":[{"when":"debuggersAvailable"}]},{"id":"terminal","themeIcon":{"id":"terminal-view-icon"},"name":"Terminal","isBuiltin":true,"views":[{}]},{"id":"~remote.forwardedPortsContainer","themeIcon":{"id":"ports-view-icon"},"name":"Ports","isBuiltin":true,"views":[{}]},{"id":"workbench.view.extension.gitlensPanel","themeIcon":{"id":"gitlens-graph"},"name":"GitLens","isBuiltin":false,"views":[]},{"id":"workbench.view.extension.refactoringConflicts","iconUrl":{"$mid":1,"fsPath":"c:\\Users\\admin\\.vscode\\extensions\\jetbrains.resharper-code-2026.3.1-win32-x64","_sep":1,"external":"file:///c%3A/Users/admin/.vscode/extensions/jetbrains.resharper-code-2026.3.1-win32-x64","path":"%%EXTENSION_DATA_PATH%%/jetbrains.resharper-code-2026.3.1-win32-x64","scheme":"file"},"name":"Refactoring
   Conflicts","isBuiltin":false,"views":[{"when":"refactoringConflicts:available"}]},{"id":"workbench.view.extension.valueTracking","themeIcon":{"id":"placeholder-icon"},"name":"Value
@@ -823,14 +852,15 @@ workbench.panel.placeholderPanels: '[{"id":"workbench.panel.markers","themeIcon"
   !gitlens:views:scm:grouped:views:launchpad"},{"when":"config.gitlens.cloudPatches.enabled
   && gitlens:gk:organization:drafts:enabled && !gitlens:hasVirtualFolders &&
   !gitlens:untrusted"},{"when":"!gitlens:hasVirtualFolders &&
-  !gitlens:untrusted"}]},{"id":"refactorPreview","themeIcon":{"id":"refactor-preview-view-icon"},"name":"Refactor
+  !gitlens:untrusted"}]},{"id":"workbench.view.extension.hediet-vscode-drawio-xml","iconUrl":{"$mid":1,"path":"%%EXTENSION_DATA_PATH%%/hediet.vscode-drawio-1.20.0/media/xml-view/icon.svg","scheme":"file"},"name":"Draw.io
+  XML","isBuiltin":false,"views":[{"when":"config.hediet.vscode-drawio.xmlView"}]},{"id":"refactorPreview","themeIcon":{"id":"refactor-preview-view-icon"},"name":"Refactor
   Preview","isBuiltin":true,"views":[{"when":"refactorPreview.enabled"}]}]'
 workbench.panel.repl.hidden: '[{"id":"workbench.panel.repl.view","isHidden":false}]'
-workbench.panel.size: "470"
+workbench.panel.size: "502"
 workbench.panel.testResults.state.hidden: '[{"id":"workbench.panel.testResults.view","isHidden":false}]'
 workbench.quickInput.viewState: '{"top":0.006904487917146145,"left":0.5249819192741333}'
 workbench.scm.views.state.hidden: '[{"id":"workbench.scm.repositories","isHidden":true},{"id":"workbench.scm","isHidden":false},{"id":"workbench.scm.history","isHidden":false},{"id":"gitlens.views.repositories","isHidden":true},{"id":"gitlens.views.commits","isHidden":false},{"id":"gitlens.views.branches","isHidden":false},{"id":"gitlens.views.remotes","isHidden":false},{"id":"gitlens.views.stashes","isHidden":false},{"id":"gitlens.views.tags","isHidden":false},{"id":"gitlens.views.worktrees","isHidden":false},{"id":"gitlens.views.contributors","isHidden":false},{"id":"gitlens.views.scm.grouped","isHidden":false},{"id":"intellij-git.branches","isHidden":false},{"id":"intellij-git.changelists","isHidden":false}]'
-workbench.sideBar.size: "185"
+workbench.sideBar.size: "258"
 workbench.statusbar.hidden: '["mutantdino.resourcemonitor"]'
 workbench.telemetryOptOutShown: "true"
 workbench.view.debug.state.hidden: '[{"id":"workbench.debug.welcome","isHidden":false},{"id":"workbench.debug.variablesView","isHidden":false},{"id":"workbench.debug.watchExpressionsView","isHidden":false},{"id":"workbench.debug.callStackView","isHidden":false},{"id":"workbench.debug.loadedScriptsView","isHidden":false},{"id":"workbench.debug.breakPointsView","isHidden":false},{"id":"jsBrowserBreakpoints","isHidden":false},{"id":"jsExcludedCallers","isHidden":false},{"id":"jsDebugNetworkTree","isHidden":false},{"id":"extension.firefox.loadedScripts","isHidden":false},{"id":"extension.firefox.eventBreakpoints","isHidden":false},{"id":"asm-code-lens.calcview-debug","isHidden":false},{"id":"CppSshTargetsView","isHidden":false},{"id":"lldb.loadedModules","isHidden":false},{"id":"lldb.excludedCallers","isHidden":false},{"id":"lldb-dap.modules","isHidden":false}]'
