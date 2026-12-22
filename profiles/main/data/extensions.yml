@@ -5,11 +5,9 @@ disabled:
   - id: bradlc.vscode-tailwindcss
     uuid: 4db62a7c-7d70-419c-96d2-6c3a4dc77ea5
     version: 0.16.0
-  - id: cweijan.vscode-office
-    uuid: 936b1be7-8595-4f76-b102-aa6bb915da73
-    version: 4.2.3
   - id: Dart-Code.dart-code
     uuid: f57f68ea-9ee8-42b5-9a97-041d3e4278c4
+    version: 3.150.0
   - id: esbenp.prettier-vscode
     uuid: 96fa4707-6983-4489-b7c5-d5ffdfdcce90
   - id: jnoortheen.nix-ide
@@ -17,22 +15,21 @@ disabled:
     version: 0.5.13
   - id: leanprover.lean4
     uuid: ddb6b8b1-9e92-40ce-90d4-45bb5f345ef9
-    version: 0.0.242
+    version: 0.0.247
   - id: rangav.vscode-thunder-client
     uuid: 2fd56207-78ef-49d4-95d2-9b801eee4dbf
-    version: 3.2.7
+    version: 3.3.0
   - id: TheNuProjectContributors.vscode-nushell-lang
     uuid: 6862b2a7-3c9b-4bae-b48f-c697c243e6e5
+    version: 2.1.0
   - id: vmware.vscode-boot-dev-pack
     uuid: 26069f6b-56ea-4c29-8e28-371698a60020
   - id: vmware.vscode-spring-boot
     uuid: 0efda145-8595-4ff7-98ef-1e3abc5e5757
-    version: 2.4.1
-  - id: vscjava.vscode-java-pack
-    uuid: 96f11e1f-1a46-4592-b084-f025b2c2a81f
+    version: 2.5.0
   - id: vscjava.vscode-spring-boot-dashboard
     uuid: 27fc0e8e-1341-4f52-9219-4e0f81590937
-    version: 0.15.0
+    version: 0.16.0
   - id: vscjava.vscode-spring-initializr
     uuid: a205ad34-542b-4c67-a9ed-f645103ad9c0
     version: 0.12.1
@@ -120,6 +117,8 @@ enabled:
     uuid: f5d7ffda-c1d6-4070-ba80-803c705a1ee6
   - id: ms-azuretools.vscode-containers
     uuid: 2cd1d691-3d69-4d2d-ae39-fda4bc4cfd3d
+  - id: MS-CEINTL.vscode-language-pack-zh-hans
+    uuid: e4ee7751-6514-4731-9cdb-7580ffa9e70b
   - id: ms-edgedevtools.vscode-edge-devtools
     uuid: 11cb120c-f665-45bc-a21e-6de8a5685850
   - id: ms-python.debugpy
@@ -190,7 +189,7 @@ enabled:
     version: 4.5.1
   - id: redhat.java
     uuid: 198a707e-28af-4e84-8610-6e2f628dd12d
-    version: 1.58.0
+    version: 1.60.2026121908
   - id: redhat.vscode-xml
     uuid: 6703768d-d42f-474e-9f6e-5f288d53f6e8
   - id: redhat.vscode-yaml
@@ -227,6 +226,8 @@ enabled:
   - id: vscjava.vscode-java-dependency
     uuid: 7865e561-1c83-410e-9b99-aabada597a7e
     version: 0.27.7
+  - id: vscjava.vscode-java-pack
+    uuid: 96f11e1f-1a46-4592-b084-f025b2c2a81f
   - id: vscjava.vscode-java-test
     uuid: 67c06b0d-1891-42ca-b2a8-113e79bff069
     version: 0.47.0
@@ -236,8 +237,6 @@ enabled:
     uuid: 9ccc1dd7-7ec4-4a46-bd4f-7d7b8b9d322a
   - id: Vue.volar
     uuid: a95ee795-1576-4ffa-acda-8d6e6a95c584
-  - id: webfreak.debug
-    uuid: 2fd22b8e-b3b8-4e7f-9a28-a5e2d1bdd0d4
   - id: wmaurer.change-case
     uuid: 2aa040bf-c73a-455d-8946-5c6cc83b8019
     version: 2.1.1

@@ -43,7 +43,7 @@
   "preferredIconTheme.dark": "catppuccin-macchiato",
   "workbench.preferredLightColorTheme": "Catppuccin Latte",
   "workbench.preferredDarkColorTheme": "Catppuccin Macchiato",
-  "workbench.colorTheme": "Catppuccin Latte",
+  "workbench.colorTheme": "GitHub Light",
   // ===================================================
   // 终端
   // ===================================================
@@ -929,12 +929,10 @@
   // 其他工具
   // ===================================================
   // ---- Smart Archive ----
-  "smart-archiver.backend.wasmTar": "auto",
-  "smart-archiver.backend.7z": "auto",
-  "smart-archiver.backend.zstd": "auto",
-  "smart-archiver.backend.rar": "auto",
-  "smart-archiver.backend.brotli": "auto",
-  "smart-archiver.backend.snappy": "auto",
+  "smart-archiver.backend.wasmTar": "bundled",
+  "smart-archiver.backend.7z": "bundled",
+  "smart-archiver.backend.zstd": "bundled",
+  "smart-archiver.backend.brotli": "bundled",
   // ---- vscode-icons ----
   "vsicons.presets.angular": false,
   "vsicons.dontShowNewVersionMessage": false,
@@ -983,4 +981,9 @@
   "resharper.dataSharing.allowDataSharing": false,
   "clangd.path": "c:\\Users\\admin\\AppData\\Roaming\\Code\\User\\globalStorage\\llvm-vs-code-extensions.vscode-clangd\\install\\23.1.0\\clangd_23.1.0\\bin\\clangd.exe",
   "chat.disableAIFeatures": true,
+  "extensions.supportAgentsWindow": {
+    "monokai.theme-monokai-pro-vscode": true,
+  },
+  "intellij.go.region": "china",
+  "intellij.go.dataSharing": "none",
 }
